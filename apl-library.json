@@ -2,7 +2,7 @@
   "name": "perspective_python",
   "package": "perspective-python",
   "version": "1.0.0",
-  "title": "مكتبة perspective_python — مكتبة perspective للغة APL للغة APL",
+  "title": "مكتبة perspective_python للغة APL",
   "description": "مكتبة perspective للغة APL. كلمات عربية للغة APL تلف حزمة perspective.",
   "entry": "perspective_python_funcs.py",
   "license": "PSF-2.0",
